@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Poem Generator</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>Poem Generator</h1>
+    <div id="main-container">
+      <div id="canvas-section">
+        <canvas id="canvas" width="800" height="550">Create your poem</canvas>
+        <div id="controls">
+          <label for="text">Enter a word</label>
+          <input id="text" type="text" />
+          <button id="btn" type="button">Add Circle</button>
+          <button id="create" type="button">Create Poem</button>
+        </div>
+      </div>
+      <div id="poem-section">
+        <pre id="poem"></pre>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
